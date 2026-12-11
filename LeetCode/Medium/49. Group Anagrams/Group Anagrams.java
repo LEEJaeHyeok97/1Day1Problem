@@ -17,10 +17,6 @@ class Solution {
             }
         } 
 
-        for(Map.Entry<String, List<String>> entry : map.entrySet()) {
-            arr.add(entry.getValue());
-        }
-
-        return arr;
+        return new ArrayList<>(map.values());
     }
 }
